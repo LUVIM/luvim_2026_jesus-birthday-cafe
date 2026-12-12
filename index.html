@@ -1,0 +1,1201 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#a52949">
+<meta property="og:title" content="예수님 생일카페 2026">
+<meta property="og:description" content="12월 20일 주일 성탄축제 이후 · 드림홀 1층 청년부실">
+<meta property="og:image" content="poster.jpg">
+
+<title>예수님 생일카페 2026</title>
+
+<style>
+:root {
+  --red: #a52949;
+  --pink: #f8dce2;
+  --cream: #fffaf1;
+  --ink: #68404b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f5dce1;
+  color: var(--ink);
+  font-family: system-ui, -apple-system, 'Malgun Gothic', sans-serif;
+  line-height: 1.65;
+}
+
+main {
+  max-width: 540px;
+  margin: auto;
+  background: var(--cream);
+  overflow: hidden;
+  box-shadow: 0 0 60px #a5294920;
+}
+
+section {
+  padding: 46px 25px;
+  text-align: center;
+}
+
+h1, h2, h3, p {
+  margin: 0 0 14px;
+}
+
+h1, h2 {
+  font-family: Georgia, 'Times New Roman', serif;
+  color: var(--red);
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: clamp(44px, 11vw, 72px);
+  letter-spacing: -2px;
+}
+
+h2 {
+  font-size: 30px;
+}
+
+small, .eyebrow {
+  font-size: 11px;
+  letter-spacing: 3px;
+  font-weight: 700;
+  color: var(--red);
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+  border: 0;
+  border-radius: 100px;
+  background: var(--red);
+  color: white;
+  padding: 12px 23px;
+}
+
+.hero {
+  background: radial-gradient(ellipse at top, #fffaf1, #f7d5df);
+  padding-top: 65px;
+}
+
+.hero img {
+  width: 100%;
+  max-height: 500px;
+  object-fit: contain;
+  border-radius: 18px;
+}
+
+.date {
+  border: 1px solid #d7a4ae;
+  border-radius: 14px;
+  padding: 20px;
+  margin-top: 24px;
+  background: #fffaf1aa;
+}
+
+.date strong {
+  font-family: Georgia, serif;
+  font-size: 39px;
+  color: var(--red);
+  display: block;
+}
+
+.dark {
+  background: var(--red);
+  color: #fff4e8;
+}
+
+.dark h2, .dark .eyebrow {
+  color: #fff4e8;
+}
+
+.count {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin: 20px 0;
+}
+
+.count div {
+  background: #ffffff18;
+  border: 1px solid #ffffff33;
+  border-radius: 12px;
+  padding: 10px 2px;
+}
+
+.count b {
+  display: block;
+  font-size: 26px;
+  font-variant-numeric: tabular-nums;
+}
+
+.count span {
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+video {
+  width: 100%;
+  border-radius: 12px;
+  background: #321b25;
+  aspect-ratio: 16 / 9;
+}
+
+.cards {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  gap: 12px;
+  padding: 8px 1px 20px;
+  scrollbar-width: thin;
+}
+
+.program {
+  flex: 0 0 100%;
+  scroll-snap-align: start;
+  border: 1px solid #e4b9c4;
+  border-radius: 18px;
+  background: white;
+  padding: 24px 15px;
+  min-height: 225px;
+}
+
+.program .emoji {
+  font-size: 42px;
+}
+
+.program h3 {
+  color: var(--red);
+  font-family: Georgia, serif;
+  font-size: 21px;
+  margin: 10px 0;
+}
+
+.program p {
+  font-size: 14px;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+}
+
+.nav button {
+  padding: 8px 17px;
+}
+
+.guest {
+  background: #f7dce3;
+}
+
+form {
+  display: grid;
+  gap: 10px;
+  text-align: left;
+}
+
+input, textarea {
+  font: inherit;
+  color: var(--ink);
+  width: 100%;
+  border: 1px solid #dcb3bd;
+  border-radius: 10px;
+  background: #fffaf7;
+  padding: 12px;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.messages {
+  text-align: left;
+  margin-top: 20px;
+  display: grid;
+  gap: 10px;
+}
+
+.message {
+  background: #fffaf7;
+  padding: 14px;
+  border-radius: 12px;
+  overflow-wrap: anywhere;
+}
+
+.message p {
+  white-space: pre-wrap;
+  margin: 5px 0;
+}
+
+.message time {
+  font-size: 11px;
+  color: #946c76;
+}
+
+.hint {
+  font-size: 12px;
+  color: #87616b;
+}
+
+.music {
+  position: fixed;
+  z-index: 5;
+  right: 14px;
+  top: 14px;
+  padding: 9px 14px;
+  font-size: 13px;
+  box-shadow: 0 2px 12px #0002;
+}
+
+.snow {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 4;
+}
+
+.flake {
+  position: absolute;
+  top: -20px;
+  color: white;
+  text-shadow: 0 0 2px #b86d89;
+  animation: fall linear infinite;
+}
+
+@keyframes fall {
+  to {
+    transform: translate(35px, 110vh) rotate(180deg);
+  }
+}
+
+#cover {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  background: radial-gradient(ellipse, #fff9ef, #f1c5d3);
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: 25px;
+  overflow: auto;
+}
+
+#cover[hidden] {
+  display: none;
+}
+
+.coverInner {
+  width: min(340px, 100%);
+}
+
+.envelope {
+  width: 100%;
+  position: relative;
+  height: 205px;
+  margin: 38px 0 20px;
+  cursor: pointer;
+  background: none;
+  padding: 0;
+  border-radius: 0;
+}
+
+.envbody {
+  position: absolute;
+  inset: 45px 0 0;
+  background: #d96e8a;
+  border-radius: 8px;
+  box-shadow: 0 10px 22px #a5294933;
+}
+
+.letter {
+  position: absolute;
+  left: 12%;
+  right: 12%;
+  top: 0;
+  height: 145px;
+  background: #fffaf1;
+  border: 1px solid #d8ac96;
+  border-radius: 5px;
+  transform: rotate(-5deg);
+  padding: 20px;
+  color: var(--red);
+  font-family: Georgia, serif;
+}
+
+.fold {
+  position: absolute;
+  inset: 45px 0 0;
+  background: #eea7b7;
+  clip-path: polygon(0 0, 50% 62%, 100% 0, 100% 100%, 0 100%);
+  border-radius: 8px;
+}
+
+.flap {
+  position: absolute;
+  inset: 45px 0 0;
+  background: #f3bdc9;
+  clip-path: polygon(0 0, 100% 0, 50% 68%);
+  transform-origin: top;
+  transition: transform .6s;
+}
+
+.seal {
+  position: absolute;
+  left: 50%;
+  top: 65%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: #a52949;
+  color: #ffe7de;
+  width: 46px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+  font-size: 24px;
+}
+
+.opening .flap {
+  transform: rotateX(180deg);
+}
+
+.opening .letter {
+  transform: translateY(-35px) rotate(-5deg);
+  transition: transform .6s;
+}
+
+.opening .seal {
+  opacity: 0;
+}
+
+.reveal {
+  opacity: 1;
+  transition: opacity .7s, transform .7s;
+}
+
+.js .reveal.pending {
+  opacity: 0;
+  transform: translateY(22px);
+}
+
+footer {
+  padding: 32px;
+  text-align: center;
+  background: #f5dce1;
+  font-size: 13px;
+}
+
+.share {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .js .reveal.pending {
+    opacity: 1;
+    transform: none;
+  }
+
+  .snow {
+    display: none;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="snow" aria-hidden="true"></div>
+
+<!-- 초대장 봉투 화면 -->
+
+<div id="cover">
+  <div class="coverInner">
+
+    <p class="eyebrow">SPECIAL INVITATION · 2026</p>
+
+    <h2>You've got<br>a love letter!</h2>
+
+    <p>당신에게 특별한 초대장이 도착했어요.</p>
+
+    <button class="envelope" id="envelope" aria-label="초대장 열기">
+      <span class="envbody"></span>
+      <span class="letter">YOU ARE INVITED<br>✦</span>
+      <span class="fold"></span>
+      <span class="flap"></span>
+      <span class="seal">♡</span>
+    </button>
+
+    <button id="open">♡ 초대장 열어보기 ♡</button>
+
+    <p class="hint" style="margin-top:20px;">
+      TO. 사랑하는 청년부 여러분
+    </p>
+
+  </div>
+</div>
+
+<!-- 배경음악 -->
+
+<button class="music" id="music" hidden>
+  ♫ 음악 켜기
+</button>
+
+<audio id="audio" loop preload="none" src="bgm.mp3"></audio>
+
+<main id="main" inert>
+
+<!-- 메인 화면 -->
+
+<section class="hero">
+
+  <p class="eyebrow">✦ DECEMBER 20, 2026 ✦</p>
+
+  <h1>Happy<br>Birthday,<br>Jesus!</h1>
+
+  <img src="poster.jpg"
+       alt="예수님 생일카페 포스터"
+       onerror="this.hidden=true;document.getElementById('cake').hidden=false">
+
+  <div id="cake" hidden style="font-size:85px;">
+    🎂
+  </div>
+
+  <h2>예수님 생일카페</h2>
+
+  <p>
+    올해 가장 특별한 생일파티,<br>
+    당신을 초대합니다.
+  </p>
+
+  <div class="date">
+
+    <small>CHRISTMAS PARTY</small>
+
+    <strong>12.20 SUN</strong>
+
+    주일 성탄축제 이후<br>
+
+    <b>드림홀 1층 청년부실</b>
+
+  </div>
+
+</section>
+
+<!-- 카운트다운 -->
+
+<section class="dark reveal">
+
+  <p class="eyebrow">COUNTDOWN TO THE PARTY</p>
+
+  <h2 id="dday">D-DAY</h2>
+
+  <div class="count">
+
+    <div>
+      <b id="days">00</b>
+      <span>DAYS</span>
+    </div>
+
+    <div>
+      <b id="hours">00</b>
+      <span>HOURS</span>
+    </div>
+
+    <div>
+      <b id="mins">00</b>
+      <span>MIN</span>
+    </div>
+
+    <div>
+      <b id="secs">00</b>
+      <span>SEC</span>
+    </div>
+
+  </div>
+
+  <p style="font-size:12px;">
+    12월 20일 0시 기준<br>
+    실제 행사는 주일 성탄축제 이후 진행됩니다.
+  </p>
+
+</section>
+
+<!-- 홍보영상 -->
+
+<section class="reveal">
+
+  <p class="eyebrow">SPECIAL INVITATION VIDEO</p>
+
+  <h2>별을 따라온 그들</h2>
+
+  <video id="film" controls playsinline
+         preload="metadata" poster="thumbnail.jpg">
+
+    <source src="video.mp4" type="video/mp4">
+
+  </video>
+
+  <p id="videoError" class="hint" hidden>
+    홍보영상 파일이 아직 등록되지 않았습니다.
+  </p>
+
+  <h3 style="margin-top:16px;">
+    왕을 뵈러 왔는데<br>
+    카페 알바생인 건에 대하여
+  </h3>
+
+  <p>동방박사도 2천 년을 달려온 그곳!</p>
+
+</section>
+
+<!-- 행사 프로그램 -->
+
+<section class="reveal" style="background:#fff1ee;">
+
+  <p class="eyebrow">CHRISTMAS PARTY LINE-UP</p>
+
+  <h2>일곱 가지 특별한 즐거움</h2>
+
+  <div class="cards" id="cards"></div>
+
+  <div class="nav">
+
+    <button id="prev" aria-label="이전 프로그램">‹</button>
+
+    <span id="page">1 / 7</span>
+
+    <button id="next" aria-label="다음 프로그램">›</button>
+
+  </div>
+
+  <p class="hint" style="margin-top:12px;">
+    좌우로 밀어 프로그램을 확인하세요.
+  </p>
+
+</section>
+
+<!-- 예수님 생일 축하 방명록 -->
+
+<section class="guest reveal">
+
+  <p class="eyebrow">♡ BIRTHDAY GUESTBOOK ♡</p>
+
+  <div style="font-size:65px;">🎂</div>
+
+  <h2>예수님, 생일 축하해요!</h2>
+
+  <p>
+    예수님께 전하는 사랑과 감사의 마음을<br>
+    남겨주세요. ♡
+  </p>
+
+  <form id="guestForm">
+
+    <label for="name">이름 또는 별명</label>
+
+    <input id="name"
+           maxlength="30"
+           required
+           placeholder="이름을 입력해 주세요">
+
+    <label for="comment">생일 축하 메시지</label>
+
+    <textarea id="comment"
+              maxlength="500"
+              required
+              placeholder="예수님, 생일 축하해요!"></textarea>
+
+    <button id="submit">
+      ♡ 축하 메시지 남기기 ♡
+    </button>
+
+  </form>
+
+  <p id="status"
+     class="hint"
+     role="status"
+     style="margin-top:12px;"></p>
+
+  <div class="messages" id="messages"></div>
+
+</section>
+
+<!-- 행사 장소 및 공유 -->
+
+<section class="reveal">
+
+  <p class="eyebrow">WHEN & WHERE</p>
+
+  <h2>우리 여기서 만나요!</h2>
+
+  <div class="date">
+
+    <strong>12.20 SUN</strong>
+
+    2026년 12월 20일 주일<br>
+
+    성탄축제 이후<br>
+
+    <b>드림홀 1층 청년부실</b>
+
+  </div>
+
+  <p style="margin-top:22px;">
+    예수님의 탄생을 함께 기뻐하는 날,<br>
+    우리의 가장 특별한 성탄 파티에<br>
+    여러분을 초대합니다.
+  </p>
+
+  <div class="share">
+
+    <button id="share">초대장 공유하기</button>
+
+    <button id="copy">링크 복사</button>
+
+  </div>
+
+  <p id="shareStatus" role="status" class="hint"></p>
+
+</section>
+
+<footer>
+
+  주인공은 예수님,<br>
+  초대받은 사람은 바로 당신!<br><br>
+
+  ♡ HAPPY BIRTHDAY, JESUS ♡
+
+</footer>
+
+</main>
+
+<script>
+
+// 방명록 연동 URL
+// 구글 Apps Script 배포 후 따옴표 안에 URL을 입력하세요.
+
+const GUESTBOOK_URL = '';
+
+const $ = id => document.getElementById(id);
+
+// 행사 프로그램
+
+const programs = [
+
+  [
+    '📸',
+    'CHRISTMAS PHOTO',
+    '포토부스 & 포토존',
+    '우리의 특별한 성탄절을 사진으로 남겨요!'
+  ],
+
+  [
+    '☕',
+    'BIRTHDAY CAFE',
+    '카페 음료 & 스페셜 굿즈',
+    '달콤한 음료와 함께 준비된 특별한 선물!'
+  ],
+
+  [
+    '🔎',
+    'TEAM BUILDING',
+    '미니 추리게임 : 사라진 수신인',
+    '목장원들과 힘을 합쳐 숨겨진 비밀을 밝혀라!'
+  ],
+
+  [
+    '🎁',
+    'SECRET FRIEND',
+    '마니또 선물 교환',
+    '두근두근, 비밀 친구에게 전하는 따뜻한 마음!'
+  ],
+
+  [
+    '💌',
+    'PRAYER CARD',
+    '2027 기도제목 카드 만들기',
+    '새로운 한 해의 소망을 기도로 채워요!'
+  ],
+
+  [
+    '🍽️',
+    'CHRISTMAS TABLE',
+    '목장별 식사 및 교제',
+    '맛있는 음식과 함께 나누는 따뜻한 시간!'
+  ],
+
+  [
+    '🎀',
+    'GIFT DRAW',
+    '깜짝 선물 추첨',
+    '파티의 마지막까지, 끝나지 않은 설렘!'
+  ]
+
+];
+
+programs.forEach((p, i) => {
+
+  const el = document.createElement('article');
+
+  el.className = 'program';
+
+  el.innerHTML = `
+    <small>0${i+1} / 07</small>
+    <div class="emoji">${p[0]}</div>
+    <h3>${p[1]}</h3>
+    <b>${p[2]}</b>
+    <p>${p[3]}</p>
+  `;
+
+  $('cards').append(el);
+
+});
+
+let page = 0;
+
+function go(i) {
+
+  page = Math.max(0, Math.min(6, i));
+
+  const cards = $('cards');
+
+  cards.scrollTo({
+    left: cards.children[page].offsetLeft -
+          cards.children[0].offsetLeft,
+    behavior: 'smooth'
+  });
+
+  $('page').textContent = `${page+1} / 7`;
+
+}
+
+$('prev').onclick = () => go(page-1);
+$('next').onclick = () => go(page+1);
+
+$('cards').addEventListener('scroll', () => {
+
+  const els = [...$('cards').children];
+
+  page = els.reduce((best,e,i) =>
+    Math.abs(e.offsetLeft -
+      els[0].offsetLeft -
+      $('cards').scrollLeft)
+    <
+    Math.abs(els[best].offsetLeft -
+      els[0].offsetLeft -
+      $('cards').scrollLeft)
+      ? i : best, 0);
+
+  $('page').textContent = `${page+1} / 7`;
+
+}, {passive:true});
+
+// 초대장 열기
+
+function openInvitation() {
+
+  if ($('cover').classList.contains('opening')) return;
+
+  $('cover').classList.add('opening');
+
+  setTimeout(() => {
+
+    $('cover').hidden = true;
+    $('main').inert = false;
+    document.body.style.overflow = '';
+    $('music').hidden = false;
+
+    window.scrollTo(0,0);
+
+  },650);
+
+}
+
+$('open').onclick = openInvitation;
+$('envelope').onclick = openInvitation;
+
+document.body.style.overflow = 'hidden';
+
+// 눈 내리는 효과
+
+for(let i=0; i<28; i++) {
+
+  const f = document.createElement('span');
+
+  f.className = 'flake';
+
+  f.textContent = i%4===0 ? '✧' : '❄';
+
+  f.style.cssText = `
+    left:${Math.random()*100}%;
+    font-size:${8+Math.random()*15}px;
+    animation-duration:${7+Math.random()*9}s;
+    animation-delay:${-Math.random()*15}s;
+    opacity:${.35+Math.random()*.55};
+  `;
+
+  document.querySelector('.snow').append(f);
+
+}
+
+// 스크롤 애니메이션
+
+if ('IntersectionObserver' in window) {
+
+  document.documentElement.classList.add('js');
+
+  const observer = new IntersectionObserver(entries => {
+
+    entries.forEach(e => {
+
+      if(e.isIntersecting) {
+
+        e.target.classList.remove('pending');
+        observer.unobserve(e.target);
+
+      }
+
+    });
+
+  }, {threshold:.08});
+
+  document.querySelectorAll('.reveal').forEach(e => {
+
+    e.classList.add('pending');
+    observer.observe(e);
+
+  });
+
+}
+
+// 실시간 카운트다운
+
+function tick() {
+
+  const target = new Date('2026-12-20T00:00:00+09:00');
+
+  const left = Math.max(0, target-Date.now());
+
+  $('dday').textContent = left
+    ? 'D-'+Math.ceil(left/86400000)
+    : 'D-DAY ♡';
+
+  $('days').textContent =
+    String(Math.floor(left/86400000)).padStart(2,'0');
+
+  $('hours').textContent =
+    String(Math.floor(left/3600000)%24).padStart(2,'0');
+
+  $('mins').textContent =
+    String(Math.floor(left/60000)%60).padStart(2,'0');
+
+  $('secs').textContent =
+    String(Math.floor(left/1000)%60).padStart(2,'0');
+
+}
+
+tick();
+
+setInterval(tick,1000);
+
+// 배경음악 재생 및 정지
+
+const audio = $('audio');
+
+$('music').onclick = async () => {
+
+  if (!audio.paused) {
+
+    audio.pause();
+    $('music').textContent = '♫ 음악 켜기';
+    return;
+
+  }
+
+  try {
+
+    await audio.play();
+    $('music').textContent = 'Ⅱ 음악 끄기';
+
+  } catch {
+
+    $('music').textContent = '음악 파일 미등록';
+
+  }
+
+};
+
+// 홍보영상 재생 시 배경음악 자동 정지
+
+$('film').addEventListener('play', () => {
+
+  audio.pause();
+
+  $('music').textContent = '♫ 음악 켜기';
+
+});
+
+$('film').addEventListener('error', () => {
+
+  $('videoError').hidden = false;
+
+});
+
+$('film').querySelector('source').addEventListener('error', () => {
+
+  $('videoError').hidden = false;
+
+});
+
+// 초대장 공유
+
+async function copy() {
+
+  try {
+
+    await navigator.clipboard.writeText(location.href);
+
+    $('shareStatus').textContent =
+      '초대장 링크를 복사했어요!';
+
+  } catch {
+
+    $('shareStatus').textContent =
+      '주소창의 링크를 복사해 주세요.';
+
+  }
+
+}
+
+$('copy').onclick = copy;
+
+$('share').onclick = async () => {
+
+  if (navigator.share) {
+
+    try {
+
+      await navigator.share({
+
+        title: document.title,
+        text: '예수님 생일카페에 초대합니다!',
+        url: location.href
+
+      });
+
+    } catch(e) {
+
+      if(e.name !== 'AbortError') copy();
+
+    }
+
+  } else {
+
+    copy();
+
+  }
+
+};
+
+// 생일 축하 방명록
+
+const KEY = 'jesus-birthday-2026-messages';
+
+let local = [];
+
+try {
+
+  local = JSON.parse(localStorage.getItem(KEY) || '[]');
+
+  if(!Array.isArray(local)) local = [];
+
+} catch {}
+
+// 방명록 표시
+
+function render(items) {
+
+  $('messages').replaceChildren();
+
+  if(!items.length) {
+
+    const p = document.createElement('p');
+
+    p.className = 'hint';
+
+    p.textContent =
+      '첫 번째 축하 메시지를 남겨주세요!';
+
+    $('messages').append(p);
+
+    return;
+
+  }
+
+  items.forEach(m => {
+
+    const card = document.createElement('article');
+
+    card.className = 'message';
+
+    const b = document.createElement('b');
+
+    b.textContent = m.name + ' ♡';
+
+    const p = document.createElement('p');
+
+    p.textContent = m.comment;
+
+    const t = document.createElement('time');
+
+    t.textContent =
+      new Date(m.date).toLocaleDateString('ko-KR');
+
+    card.append(b,p,t);
+
+    $('messages').append(card);
+
+  });
+
+}
+
+// 방명록 불러오기
+
+async function load() {
+
+  if(!GUESTBOOK_URL) {
+
+    render(local);
+
+    $('status').textContent =
+      '미리보기 모드: 메시지는 현재 브라우저에만 저장됩니다.';
+
+    return;
+
+  }
+
+  try {
+
+    const r = await fetch(GUESTBOOK_URL, {
+      cache:'no-store'
+    });
+
+    if(!r.ok) throw Error();
+
+    const data = await r.json();
+
+    if(!Array.isArray(data)) throw Error();
+
+    render(data);
+
+    $('status').textContent =
+      '남긴 메시지는 모든 방문자에게 공개됩니다.';
+
+  } catch {
+
+    $('status').textContent =
+      '방명록을 불러오지 못했어요. 연결 설정을 확인해 주세요.';
+
+  }
+
+}
+
+load();
+
+// 방명록 작성
+
+$('guestForm').addEventListener('submit', async e => {
+
+  e.preventDefault();
+
+  const m = {
+
+    name: $('name').value.trim(),
+
+    comment: $('comment').value.trim(),
+
+    date: new Date().toISOString()
+
+  };
+
+  if(!m.name || !m.comment) return;
+
+  $('submit').disabled = true;
+
+  try {
+
+    if(GUESTBOOK_URL) {
+
+      const r = await fetch(GUESTBOOK_URL, {
+
+        method:'POST',
+
+        body:new URLSearchParams({
+
+          name:m.name,
+
+          comment:m.comment
+
+        })
+
+      });
+
+      const result = await r.json();
+
+      if(!r.ok || !result.ok) throw Error();
+
+      await load();
+
+    } else {
+
+      local.unshift(m);
+
+      localStorage.setItem(KEY, JSON.stringify(local));
+
+      render(local);
+
+    }
+
+    $('guestForm').reset();
+
+    $('status').textContent = GUESTBOOK_URL
+
+      ? '축하 메시지가 등록되었어요!'
+
+      : '이 브라우저에 저장했어요. 공유 기능은 별도 연결이 필요합니다.';
+
+  } catch {
+
+    $('status').textContent =
+      '저장하지 못했어요. 다시 시도해 주세요.';
+
+  } finally {
+
+    $('submit').disabled = false;
+
+  }
+
+});
+
+</script>
+
+</body>
+</html>
