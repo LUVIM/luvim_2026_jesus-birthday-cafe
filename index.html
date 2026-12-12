@@ -458,7 +458,7 @@ footer {
   ♫ 음악 켜기
 </button>
 
-<audio id="audio" loop preload="none" src="bgm.m4a"></audio>
+<audio id="audio" autoplay loop preload="auto" playsinline src="bgm.m4a"></audio>
 
 <main id="main" inert>
 
@@ -810,9 +810,24 @@ $('cards').addEventListener('scroll', () => {
 
 // 초대장 열기
 
+
 function openInvitation() {
 
   if ($('cover').classList.contains('opening')) return;
+
+  const bgm = $('audio');
+
+  bgm.volume = 0.5;
+
+  bgm.play().then(() => {
+
+    $('music').textContent = 'Ⅱ 음악 끄기';
+
+  }).catch(() => {
+
+    $('music').textContent = '♫ 음악 켜기';
+
+  });
 
   $('cover').classList.add('opening');
 
@@ -823,11 +838,16 @@ function openInvitation() {
     document.body.style.overflow = '';
     $('music').hidden = false;
 
+    $('music').textContent = bgm.paused
+      ? '♫ 음악 켜기'
+      : 'Ⅱ 음악 끄기';
+
     window.scrollTo(0,0);
 
   },650);
 
 }
+
 
 $('open').onclick = openInvitation;
 $('envelope').onclick = openInvitation;
