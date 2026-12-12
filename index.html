@@ -268,8 +268,10 @@ textarea {
 .flake {
   position: absolute;
   top: -20px;
-  color: white;
-  text-shadow: 0 0 2px #b86d89;
+  color: #FFFFFF;
+  font-family: Arial, "Segoe UI Symbol", sans-serif;
+  font-variant-emoji: text;
+  text-shadow: 0 0 5px #FFFFFF, 0 0 10px #FFFFFF;
   animation: fall linear infinite;
 }
 
@@ -856,13 +858,13 @@ document.body.style.overflow = 'hidden';
 
 // 눈 내리는 효과
 
-for(let i=0; i<28; i++) {
+for(let i=0; i<55; i++) {
 
   const f = document.createElement('span');
 
   f.className = 'flake';
 
-  f.textContent = i%4===0 ? '✧' : '❄';
+  f.textContent = i%4===0 ? '✧' : '❄︎';
 
   f.style.cssText = `
     left:${Math.random()*100}%;
